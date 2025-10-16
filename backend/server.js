@@ -19,9 +19,6 @@ app.use(express.urlencoded({ extended: true }));
 // Serve uploaded images statically
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
-// MongoDB connection
-const MONGODB_URI = 'mongodb+srv://preethamgshiva2004:ErYObiisPTujmIUV@cluster0.3aopcza.mongodb.net/fixit?retryWrites=true&w=majority&appName=Cluster0';
-
 console.log('Attempting to connect to MongoDB...');
 mongoose.connect(MONGODB_URI, {
   useNewUrlParser: true,
