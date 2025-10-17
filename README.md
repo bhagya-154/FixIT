@@ -134,5 +134,5 @@ Contributions are welcome! Fork the repo, create a feature branch, and open a PR
 
 ## 👨‍💻 Author
 
-**Preetham G Shiva**
-Full Stack Developer | MERN | Python | AI/ML Enthusiast
+**Bhagyashree**
+
